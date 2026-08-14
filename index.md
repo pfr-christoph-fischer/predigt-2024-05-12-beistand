@@ -10,9 +10,9 @@ series: "Österliche Freudenzeit 2024"
 summary: "Wir sind verwirrt, Jesus! Verwirrt, orientierungslos und allein. Wir brauchen dich, Jesus--jetzt, mehr als jemals zuvor. Gut, dass du uns einen Beistand geschickt hast--deinen Heiligen Geist. So haben wir Hoffnung."
 source: pfarrplaner
 source_id: "70@planer.pfarr.tools"
-cover: cover.
+cover: beistand.jpg
 cover_alt: "Titelbild zur Predigt \"Beistand\"."
-audio: audio.mp3
+audio: beistand.mp3
 audio_duration: "16:07"
 legacy_id: 443
 events:
